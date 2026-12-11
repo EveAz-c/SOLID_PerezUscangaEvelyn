@@ -1,35 +1,26 @@
-import java.awt.*;
-
 public class Main {
-    public static void main(String[] args) {
-
+    public static void main (String[] args){
         Piston miPiston = new Piston();
         Puerta miPuerta = new Puerta();
         Lampara miLampara = new Lampara();
-        BloqueMusical miBloque = new BloqueMusical();
+        BloqueMusical miBloqueMusical = new BloqueMusical();
 
-        System.out.println("Se activa la palanca ");
+        System.out.println("Se activa la palanca.");
         miPiston.activar();
         miPuerta.activar();
         miLampara.activar();
-        miBloque.activar();
+        miBloqueMusical.activar();
 
-        System.out.println("Se desactiva la palanca");
+        System.out.println("Se desactiva la palanca.");
         miPiston.desactivar();
-        miPiston.desactivar();
+        miPuerta.desactivar();
         miLampara.desactivar();
-        miBloque.desactivar();
+        miBloqueMusical.desactivar();
 
         Zombie miZombie = new Zombie();
         Esqueleto miEsqueleto = new Esqueleto();
 
         miZombie.quemarEnLava();
         miEsqueleto.quemarEnLava();
-
-        miZombie.atacar();
-        miEsqueleto.atacar();
-
     }
-
-
 }

@@ -1,4 +1,4 @@
-public interface ActivavblePorRedstone {
+public interface ActivablePorRedstone{
     void activar();
     void desactivar();
 }
