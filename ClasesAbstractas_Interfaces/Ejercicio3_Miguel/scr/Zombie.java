@@ -1,3 +1,4 @@
+package ClasesAbstractas_Interfaces.Ejercicio3_Miguel.scr;
 public class Zombie extends MobHostil{
     public Zombie(){
         super("Zombie",20 );

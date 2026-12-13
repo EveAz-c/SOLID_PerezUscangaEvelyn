@@ -1,3 +1,4 @@
+package ClasesAbstractas_Interfaces.Ejercicio3_Miguel.scr;
 public abstract class MobHostil{
     String nombre;
     int salud;
