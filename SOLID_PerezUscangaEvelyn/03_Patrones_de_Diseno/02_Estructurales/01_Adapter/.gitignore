@@ -1,0 +1,6 @@
+# Compilación y caché
+build/
+*.o
+*.out
+__pycache__/
+*.pyc
